@@ -1,10 +1,3 @@
-# Table of Contents
-[Big Picture]
-[Methodology]
-[References]
-[Ref: Bio Theory]
-[Ref: Methods]
-[Files]
 # Big Picture
 T and B cell search environment
 
