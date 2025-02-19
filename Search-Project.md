@@ -16,4 +16,5 @@ Ferdous, J., Fricke, G.M., Moses, M.E. (2022). Modeling Immune Search Through th
 Weaver, J. J. A., & Smith, A. M. (2024). Quantitatively mapping immune control during influenza. Current Opinion in Systems Biology, 38, 100516. https://doi.org/10.1016/j.coisb.2024.100516
 
 Ref: Methods
-Files
+# Files
+(open ref)[https://github.com/m-shaklee/Research/blob/References/search/A%20spatial%20model%20of%20the%20efficiency%20of%20T%20cell%20search.pdf]
