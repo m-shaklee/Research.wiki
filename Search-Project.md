@@ -17,4 +17,4 @@ Weaver, J. J. A., & Smith, A. M. (2024). Quantitatively mapping immune control d
 
 Ref: Methods
 # Files
-(open ref)[https://github.com/m-shaklee/Research/blob/References/search/A%20spatial%20model%20of%20the%20efficiency%20of%20T%20cell%20search.pdf]
+[open ref](https://github.com/m-shaklee/Research/blob/References/search/A%20spatial%20model%20of%20the%20efficiency%20of%20T%20cell%20search.pdf)
